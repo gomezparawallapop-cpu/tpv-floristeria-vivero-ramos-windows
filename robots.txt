@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gomezparawallapop-cpu.github.io/tpv-floristeria-vivero-ramos-windows/sitemap.xml
